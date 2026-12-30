@@ -1,2 +1,0 @@
-# Zenox
-Zenox_tel
